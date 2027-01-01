@@ -1,5 +1,5 @@
 {
-  "takenAt": "2026-12-31T09:04:00.574Z",
+  "takenAt": "2027-01-01T09:28:27.793Z",
   "source": "https://vgwdudjgvkmlnnfgonbk.supabase.co",
   "tables": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "table": "debts",
-      "rows": 34
+      "rows": 36
     },
     {
       "table": "links",
